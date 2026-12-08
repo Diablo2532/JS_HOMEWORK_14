@@ -1,5 +1,29 @@
-const lampStatus = document.getElementById("lamp")
-const divLampTonggel = document.getElementById("toggleLamp")
-divLampTonggel.addEventListener('click', ()=> {
-lampStatus.classList.toggle("is-on");
-})
+const greetingButton = document.getElementById("greetingButton");
+const showButton = document.getElementById("showButton");
+const createdButtonSlot = document.getElementById("createdButtonSlot");
+const lamp = document.getElementById("lamp");
+const toggleLamp = document.getElementById("toggleLamp");
+
+greetingButton.addEventListener("click", () => {
+  window.alert("Привіт тобі, клацальщик!");
+});
+
+showButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  if (createdButtonSlot.firstElementChild) return;
+
+  const button = document.createElement("button");
+  button.className = "button";
+  button.type = "button";
+  button.textContent = "Натисни мене";
+  createdButtonSlot.append(button);
+  showButton.setAttribute("aria-disabled", "true");
+  showButton.textContent = "Кнопку створено";
+});
+
+toggleLamp.addEventListener("click", () => {
+  const isOn = lamp.classList.toggle("is-on");
+  toggleLamp.setAttribute("aria-pressed", String(isOn));
+  toggleLamp.textContent = isOn ? "Вимкнути" : "Увімкнути";
+  lamp.setAttribute("aria-label", `Лампочка ${isOn ? "увімкнена" : "вимкнена"}`);
+});

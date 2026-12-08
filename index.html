@@ -1,17 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="./assets/js/index.js" defer ></script>
-    <link rel="stylesheet" href="./assets/css/reset.css">
-    <link rel="stylesheet" href="./assets/css/style.css">
-</head>
-<body>
-    <div class="lamp-container">
-  <div id="lamp">Лампочка</div>
-  <button id="toggleLamp">Натисни</button>
-</div>
-</body>
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <meta
+      name="description"
+      content="Практичні завдання з JavaScript: події, створення елементів і перемикання класів."
+    />
+    <title>Практика JavaScript</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/js/index.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <p class="eyebrow">Домашнє завдання · JavaScript</p>
+        <h1>Практика взаємодії</h1>
+        <p class="intro">Три невеликі вправи з подіями, DOM і класами CSS.</p>
+      </header>
+      <div class="exercise-grid">
+        <section class="card" aria-labelledby="greeting-title">
+          <span class="card-number" aria-hidden="true">01</span>
+          <h2 id="greeting-title">Привітання</h2>
+          <p>Натисни кнопку, щоб побачити повідомлення.</p>
+          <button
+            class="button button-primary"
+            id="greetingButton"
+            type="button"
+          >
+            Привітатися
+          </button>
+        </section>
+        <section class="card" aria-labelledby="reveal-title">
+          <span class="card-number" aria-hidden="true">02</span>
+          <h2 id="reveal-title">Створення кнопки</h2>
+          <p>Додай нову кнопку на сторінку натисканням.</p>
+          <a
+            class="button button-primary"
+            id="showButton"
+            href="#createdButtonSlot"
+          >
+            Клікни, аби з’явилась кнопка
+          </a>
+          <div
+            class="created-button-slot"
+            id="createdButtonSlot"
+            aria-live="polite"
+          ></div>
+        </section>
+        <section class="card card-lamp" aria-labelledby="lamp-title">
+          <span class="card-number" aria-hidden="true">03</span>
+          <h2 id="lamp-title">Керування лампочкою</h2>
+          <p>Перемикай стан лампочки кнопкою.</p>
+          <div class="lamp-container">
+            <div
+              class="lamp"
+              id="lamp"
+              role="img"
+              aria-label="Лампочка вимкнена"
+            >
+              <span class="lamp-core" aria-hidden="true"></span>
+            </div>
+            <button
+              class="button button-secondary"
+              id="toggleLamp"
+              type="button"
+              aria-pressed="false"
+            >
+              Увімкнути
+            </button>
+          </div>
+        </section>
+      </div>
+      <footer>Зроблено з HTML, CSS і JavaScript</footer>
+    </main>
+  </body>
 </html>
