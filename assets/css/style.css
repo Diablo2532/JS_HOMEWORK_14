@@ -21,7 +21,7 @@ h1 { margin: 0; font-size: clamp(2.2rem, 6vw, 3.65rem); letter-spacing: -.055em;
 .card h2 { margin: 28px 0 8px; font-size: 1.25rem; letter-spacing: -.025em; }
 .card p { min-height: 48px; margin: 0 0 20px; color: var(--muted); line-height: 1.55; }
 .card-number { position: absolute; top: 24px; right: 26px; color: #a4a9ba; font-size: .82rem; font-weight: 700; }
-.button { min-height: 44px; padding: 0 17px; border: 0; border-radius: 11px; cursor: pointer; font-weight: 700; transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 17px; border: 0; border-radius: 11px; cursor: pointer; font-weight: 700; text-decoration: none; transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease; }
 .button:hover { transform: translateY(-1px); }
 .button:active { transform: translateY(0); }
 .button:focus-visible { outline: 3px solid #9a99ff; outline-offset: 3px; }
@@ -32,10 +32,10 @@ h1 { margin: 0; font-size: clamp(2.2rem, 6vw, 3.65rem); letter-spacing: -.055em;
 .created-button-slot { margin-top: 12px; }
 .created-button-slot:empty { display: none; }
 .card-lamp { grid-column: 1 / -1; min-height: 250px; }
-.lamp-container { display: flex; align-items: center; gap: 22px; }
+.lamp-container { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .lamp { display: grid; width: 62px; height: 62px; place-items: center; border: 2px solid #c8cbd5; border-radius: 50%; background: #e7e9ef; transition: background 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
 .lamp-core { width: 23px; height: 23px; border-radius: 50%; background: #c4c8d2; transition: background 220ms ease; }
-.lamp.is-on { border-color: #efc34a; background: #fff1b7; box-shadow: 0 0 0 8px rgb(255 215 105 / 14%), 0 0 35px rgb(255 203 71 / 42%); }
+.lamp.is-on { border-color: white; background: yellow; box-shadow: 0 0 0 8px rgb(255 215 105 / 14%), 0 0 35px rgb(255 203 71 / 42%); }
 .lamp.is-on .lamp-core { background: #ffc941; }
 footer { padding-top: 28px; color: #9299aa; font-size: .85rem; text-align: center; }
 @media (max-width: 640px) {

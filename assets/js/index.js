@@ -5,21 +5,19 @@ const lamp = document.getElementById("lamp");
 const toggleLamp = document.getElementById("toggleLamp");
 
 greetingButton.addEventListener("click", () => {
-  window.alert("Привіт тобі, клацальщику!");
+  window.alert("Привіт тобі, клацальщик!");
 });
 
-showButton.addEventListener("click", () => {
+showButton.addEventListener("click", (event) => {
+  event.preventDefault();
   if (createdButtonSlot.firstElementChild) return;
 
   const button = document.createElement("button");
   button.className = "button";
   button.type = "button";
   button.textContent = "Натисни мене";
-  button.addEventListener("click", () => {
-    window.alert("Ти натиснув нову кнопку!");
-  });
   createdButtonSlot.append(button);
-  showButton.disabled = true;
+  showButton.setAttribute("aria-disabled", "true");
   showButton.textContent = "Кнопку створено";
 });
 
