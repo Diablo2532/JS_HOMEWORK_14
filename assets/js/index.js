@@ -1,7 +1,5 @@
-const url = document.getElementById("showButton");
-url.addEventListener("click", (event) => {
-  event.preventDefault();
-  const button = document.createElement("button");
-  button.textContent = "Натисни мене";
-  url.after(button);
-});
+const lampStatus = document.getElementById("lamp")
+const divLampTonggel = document.getElementById("toggleLamp")
+divLampTonggel.addEventListener('click', ()=> {
+lampStatus.classList.toggle("is-on");
+})
