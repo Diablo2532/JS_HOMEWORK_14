@@ -1,4 +1,7 @@
-const button = document.getElementById("btn");
-button.addEventListener("click", () =>{
-    alert("Привіт тобі, клацальщик")
+const url = document.getElementById("showButton");
+url.addEventListener("click", (event) => {
+  event.preventDefault();
+  const button = document.createElement("button");
+  button.textContent = "Натисни мене";
+  url.after(button);
 });
