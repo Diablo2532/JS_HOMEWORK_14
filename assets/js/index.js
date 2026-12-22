@@ -19,5 +19,7 @@ showButton.addEventListener("click", (event) => {
 });
 
 toggleLamp.addEventListener("click", () => {
-  lamp.classList.toggle("is-on");
+  const isOn = lamp.style.backgroundColor === "yellow";
+  lamp.style.backgroundColor = isOn ? "grey" : "yellow";
+  lamp.style.borderColor = isOn ? "darkgray" : "white";
 });
